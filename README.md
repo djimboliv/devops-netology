@@ -9,3 +9,4 @@
 - конфигурационные файлы CLI (`.terraformrc`, `terraform.rc`).
 Изменение в ветке fix
 Коммит 1 из PyCharm
+Коммит 2 из PyCharm
