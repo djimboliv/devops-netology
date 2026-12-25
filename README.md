@@ -7,3 +7,4 @@
 - файлы переменных `*.tfvars` и `*.tfvars.json` (могут содержать пароли и секреты);
 - локальные файлы переопределения конфигурации (`override.tf`, `override.tf.json`, `*_override.tf`, `*_override.tf.json`);
 - конфигурационные файлы CLI (`.terraformrc`, `terraform.rc`).
+Изменение в ветке fix
