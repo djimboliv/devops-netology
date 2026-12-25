@@ -8,3 +8,4 @@
 - локальные файлы переопределения конфигурации (`override.tf`, `override.tf.json`, `*_override.tf`, `*_override.tf.json`);
 - конфигурационные файлы CLI (`.terraformrc`, `terraform.rc`).
 Изменение в ветке fix
+Коммит 1 из PyCharm
